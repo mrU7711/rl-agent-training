@@ -1,0 +1,19 @@
+environment:
+  name: "GridWorld"
+  grid_size: 8
+  goal: [7, 7]
+  obstacles: [[2,2],[2,3],[3,2],[5,5],[5,6],[6,5]]
+agent:
+  algorithm: "dqn"
+  hidden_dim: 128
+  learning_rate: 0.001
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay: 0.995
+  batch_size: 32
+  memory_size: 10000
+  target_update: 10
+training:
+  episodes: 500
+  max_steps: 200
